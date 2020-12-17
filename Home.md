@@ -72,12 +72,30 @@ Below we can see the global statistics and have various features like total case
 
 ![](https://github.com/jun0405/umkc_cs5590_web_android/blob/master/WebProject2/Documentation/F3.JPG)
 
-Future Work : Tracking by each country and applying all features on every country.
+
+ Tracking by each country and applying all features on every country.
+
+![](https://github.com/jun0405/umkc_cs5590_web_android/blob/master/WebProject2/Documentation/projectpic.PNG)
+
+According the particular country
+
+![](https://github.com/jun0405/umkc_cs5590_web_android/blob/master/WebProject2/Documentation/projectpic2.PNG)
+
+![](https://github.com/jun0405/umkc_cs5590_web_android/blob/master/WebProject2/Documentation/projectpic3.PNG)
+
+
+![](https://github.com/jun0405/umkc_cs5590_web_android/blob/master/WebProject2/Documentation/projectpic4.PNG)  ![](https://github.com/jun0405/umkc_cs5590_web_android/blob/master/WebProject2/Documentation/projectpic5.PNG)
+
+
+
+
 
 
 * Work Distribution: 
 * Rajeshwari Sai Aishwarya Puppala: Screen Designs, Code development and API implementation
 * Jun Yang: Analyze data,user login, and Documentation 
+
+
 
 * References:
 Disease.sh. (n.d.). Retrieved from https://corona.lmao.ninja/
@@ -85,4 +103,4 @@ Kyle Redelinghuys. (2020). COVID 10 API. COVID 19 API. https://covid19api.com/
 Coronavirus Update (Live): 50,663,041 Cases and 1,260,645 Deaths from COVID-19 Virus Pandemic - Worldometer. (2020). Https://Www.Worldometers.Info/Coronavirus/. https://www.worldometers.info/coronavirus/
 
 
-
+Video Link: [https://drive.google.com/file/d/188qz2sdv8b7MvpU3Y8VF7_Vua46PA19A/view?usp=sharing](https://drive.google.com/file/d/188qz2sdv8b7MvpU3Y8VF7_Vua46PA19A/view?usp=sharing)
